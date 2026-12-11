@@ -1,0 +1,9 @@
+{
+  "name": "X_22 Real Multiverse Cards",
+  "short_name": "X_22 Cards",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#4f46e5",
+  "description": "Multi-universe trading card & comic vault, price guide, and 100-point pre-grader."
+}
